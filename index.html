@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Calculator</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+<center>
+    <h1>SCORE BACLL</h1>
+    <form id="scoreForm">
+        <div class="grade-box">
+            <label for="math">Math:</label>
+            <input id="math" class="score-input" type="text">
+            <div id="grade_math" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="khmer">Khmer:</label>
+            <input id="khmer" class="score-input" type="number">
+            <div id="grade_khmer" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="Chemistry">Chemistry:</label>
+            <input id="Chemistry" class="score-input" type="number">
+            <div id="grade_chemistry" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="Physics">Physics:</label>
+            <input id="Physics" class="score-input" type="number">
+            <div id="grade_physics" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="Biology">Biology:</label>
+            <input id="Biology" class="score-input" type="number">
+            <div id="grade_biology" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="History">History:</label>
+            <input id="History" class="score-input" type="number">
+            <div id="grade_history" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="English">English:</label>
+            <input id="English" class="score-input" type="number">
+            <div id="grade_english" class="grade-output"></div>
+        </div>
+
+        <button type="button" onclick="submitScore()">Submit</button>
+
+        <p id="totalScore">Total Score: </p>
+        <p id="finalGrade">Final Grade: </p>
+    </form>
+</center>
+
+<script src="index.js"></script>
+</body>
+</html>
